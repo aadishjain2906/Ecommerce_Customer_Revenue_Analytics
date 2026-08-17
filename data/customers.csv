@@ -1,0 +1,601 @@
+customer_id,age,gender,region,acquisition_channel
+1,22,Female,North,Organic
+2,54,Male,East,Social
+3,48,Female,East,Email
+4,38,Female,South,Social
+5,38,Female,North,Paid Search
+6,58,Male,North,Referral
+7,22,Male,North,Paid Search
+8,50,Female,East,Email
+9,27,Male,North,Social
+10,22,Male,Central,Organic
+11,42,Male,South,Social
+12,63,Male,West,Organic
+13,52,Male,West,Referral
+14,53,Male,East,Email
+15,51,Male,Central,Paid Search
+16,54,Male,North,Social
+17,42,Male,South,Email
+18,24,Female,South,Paid Search
+19,57,Male,North,Paid Search
+20,39,Female,South,Social
+21,41,Female,South,Paid Search
+22,35,Female,West,Email
+23,26,Male,South,Organic
+24,61,Female,Central,Referral
+25,54,Female,West,Paid Search
+26,48,Female,Central,Social
+27,36,Female,North,Organic
+28,56,Female,Central,Paid Search
+29,43,Female,West,Email
+30,38,Male,Central,Paid Search
+31,39,Female,South,Organic
+32,28,Male,Central,Social
+33,22,Female,East,Organic
+34,44,Female,North,Paid Search
+35,59,Male,East,Social
+36,20,Female,North,Social
+37,58,Male,Central,Email
+38,56,Female,South,Email
+39,31,Male,South,Referral
+40,47,Female,East,Organic
+41,25,Male,East,Paid Search
+42,53,Female,North,Organic
+43,50,Female,Central,Organic
+44,34,Female,Central,Paid Search
+45,21,Female,West,Social
+46,63,Female,West,Referral
+47,38,Female,East,Email
+48,59,Male,East,Email
+49,49,Female,East,Email
+50,54,Male,North,Organic
+51,53,Female,North,Referral
+52,27,Male,South,Referral
+53,35,Female,East,Organic
+54,39,Female,North,Social
+55,41,Male,North,Referral
+56,20,Female,Central,Social
+57,43,Female,South,Referral
+58,25,Female,East,Referral
+59,52,Female,East,Social
+60,50,Female,West,Organic
+61,61,Female,West,Paid Search
+62,53,Male,South,Paid Search
+63,35,Male,Central,Social
+64,63,Male,South,Social
+65,37,Female,Central,Social
+66,33,Male,East,Organic
+67,60,Female,North,Paid Search
+68,35,Female,West,Email
+69,21,Male,North,Organic
+70,40,Female,West,Paid Search
+71,55,Female,North,Referral
+72,26,Male,South,Organic
+73,39,Male,West,Social
+74,24,Male,Central,Paid Search
+75,50,Male,East,Organic
+76,40,Male,North,Social
+77,33,Female,South,Social
+78,28,Male,Central,Organic
+79,44,Male,West,Organic
+80,49,Female,North,Organic
+81,62,Female,South,Email
+82,38,Female,South,Referral
+83,25,Female,North,Organic
+84,57,Male,Central,Paid Search
+85,47,Male,West,Paid Search
+86,50,Other,North,Paid Search
+87,22,Female,West,Paid Search
+88,32,Female,East,Organic
+89,54,Male,North,Social
+90,57,Female,East,Paid Search
+91,38,Female,North,Paid Search
+92,55,Male,South,Paid Search
+93,57,Female,Central,Referral
+94,36,Female,West,Email
+95,60,Male,North,Social
+96,31,Male,Central,Paid Search
+97,29,Female,East,Referral
+98,50,Male,Central,Referral
+99,47,Male,West,Organic
+100,24,Male,South,Referral
+101,57,Male,East,Email
+102,27,Female,East,Organic
+103,55,Female,West,Email
+104,18,Male,South,Organic
+105,55,Other,South,Organic
+106,54,Female,South,Organic
+107,54,Male,South,Social
+108,49,Female,North,Email
+109,40,Male,North,Social
+110,51,Other,Central,Organic
+111,31,Female,North,Organic
+112,54,Female,Central,Referral
+113,44,Male,North,Referral
+114,39,Female,West,Email
+115,41,Male,South,Organic
+116,44,Male,East,Referral
+117,19,Male,South,Email
+118,24,Female,East,Social
+119,29,Male,East,Organic
+120,23,Female,East,Referral
+121,38,Female,South,Social
+122,49,Male,East,Organic
+123,48,Male,Central,Paid Search
+124,40,Male,East,Social
+125,58,Female,South,Organic
+126,44,Female,North,Paid Search
+127,21,Male,South,Social
+128,53,Female,North,Referral
+129,45,Male,North,Organic
+130,47,Female,Central,Social
+131,44,Female,North,Referral
+132,44,Female,East,Referral
+133,22,Female,Central,Referral
+134,44,Female,Central,Organic
+135,55,Male,North,Referral
+136,32,Male,North,Referral
+137,46,Male,South,Paid Search
+138,19,Female,East,Social
+139,34,Female,Central,Social
+140,38,Female,South,Social
+141,64,Female,North,Paid Search
+142,28,Male,South,Referral
+143,30,Female,Central,Referral
+144,37,Male,North,Paid Search
+145,64,Male,South,Referral
+146,58,Female,North,Paid Search
+147,19,Other,North,Email
+148,28,Female,Central,Social
+149,56,Male,North,Social
+150,20,Female,South,Organic
+151,58,Male,Central,Email
+152,31,Female,West,Paid Search
+153,61,Female,North,Paid Search
+154,31,Male,East,Organic
+155,38,Male,Central,Referral
+156,49,Male,East,Organic
+157,23,Other,East,Email
+158,44,Male,East,Referral
+159,41,Female,West,Organic
+160,54,Female,North,Social
+161,64,Female,Central,Social
+162,49,Male,Central,Paid Search
+163,37,Female,North,Email
+164,37,Male,Central,Social
+165,37,Female,Central,Social
+166,56,Female,West,Social
+167,33,Female,South,Referral
+168,25,Female,East,Email
+169,33,Male,Central,Paid Search
+170,19,Female,North,Referral
+171,22,Male,Central,Referral
+172,22,Male,Central,Referral
+173,54,Male,West,Email
+174,51,Male,South,Paid Search
+175,50,Male,East,Email
+176,39,Male,North,Paid Search
+177,51,Male,Central,Paid Search
+178,25,Female,South,Social
+179,60,Female,North,Referral
+180,41,Male,West,Social
+181,62,Male,West,Paid Search
+182,25,Male,West,Social
+183,41,Female,North,Paid Search
+184,50,Male,West,Email
+185,41,Male,West,Paid Search
+186,38,Male,West,Social
+187,25,Male,Central,Paid Search
+188,35,Male,South,Paid Search
+189,29,Female,South,Referral
+190,32,Female,Central,Paid Search
+191,50,Female,East,Organic
+192,47,Female,East,Paid Search
+193,46,Female,South,Social
+194,35,Male,West,Organic
+195,63,Female,West,Paid Search
+196,22,Female,North,Organic
+197,34,Male,East,Social
+198,23,Female,Central,Email
+199,33,Male,South,Referral
+200,63,Female,South,Paid Search
+201,35,Female,Central,Referral
+202,60,Female,North,Paid Search
+203,41,Female,South,Email
+204,50,Female,East,Social
+205,39,Female,West,Email
+206,30,Female,North,Email
+207,53,Male,East,Social
+208,63,Female,North,Paid Search
+209,30,Female,West,Social
+210,54,Male,West,Referral
+211,30,Male,East,Referral
+212,51,Female,South,Referral
+213,55,Male,North,Organic
+214,39,Male,Central,Social
+215,52,Male,West,Organic
+216,30,Male,South,Email
+217,21,Male,East,Referral
+218,22,Female,West,Organic
+219,39,Male,West,Email
+220,60,Female,East,Referral
+221,23,Female,South,Referral
+222,39,Male,West,Paid Search
+223,51,Male,West,Organic
+224,27,Female,East,Referral
+225,51,Male,North,Referral
+226,32,Male,East,Social
+227,56,Female,West,Referral
+228,45,Other,Central,Organic
+229,43,Female,East,Email
+230,26,Male,South,Organic
+231,39,Female,East,Referral
+232,58,Female,North,Email
+233,18,Male,North,Referral
+234,53,Female,West,Social
+235,41,Male,Central,Organic
+236,51,Male,Central,Organic
+237,49,Female,East,Paid Search
+238,38,Male,North,Email
+239,32,Male,Central,Organic
+240,47,Female,East,Referral
+241,24,Other,South,Paid Search
+242,45,Female,Central,Social
+243,22,Female,West,Paid Search
+244,48,Other,West,Social
+245,47,Male,South,Social
+246,21,Male,Central,Organic
+247,53,Male,East,Social
+248,37,Male,East,Email
+249,54,Female,West,Referral
+250,19,Male,West,Paid Search
+251,26,Male,North,Referral
+252,41,Male,South,Referral
+253,26,Male,South,Referral
+254,33,Female,Central,Paid Search
+255,49,Male,West,Referral
+256,24,Male,South,Social
+257,49,Male,West,Organic
+258,22,Female,West,Paid Search
+259,26,Female,South,Email
+260,45,Female,East,Organic
+261,55,Male,Central,Social
+262,26,Male,East,Email
+263,32,Female,North,Organic
+264,61,Female,West,Social
+265,64,Female,East,Paid Search
+266,45,Female,East,Social
+267,39,Female,West,Paid Search
+268,34,Male,Central,Referral
+269,46,Male,South,Organic
+270,45,Female,East,Referral
+271,31,Male,North,Email
+272,19,Female,West,Referral
+273,25,Female,East,Referral
+274,63,Female,South,Organic
+275,37,Female,West,Referral
+276,40,Female,East,Social
+277,39,Female,East,Referral
+278,54,Female,East,Referral
+279,21,Female,South,Social
+280,21,Male,North,Paid Search
+281,30,Female,Central,Organic
+282,40,Female,North,Organic
+283,49,Male,South,Paid Search
+284,41,Male,West,Referral
+285,38,Female,North,Social
+286,62,Female,West,Social
+287,25,Male,West,Paid Search
+288,44,Male,West,Social
+289,43,Male,South,Email
+290,40,Male,North,Referral
+291,55,Female,Central,Email
+292,30,Male,South,Email
+293,62,Male,Central,Referral
+294,33,Female,North,Social
+295,43,Male,North,Referral
+296,42,Male,West,Paid Search
+297,57,Female,Central,Organic
+298,38,Female,Central,Social
+299,31,Other,West,Organic
+300,19,Female,South,Organic
+301,35,Male,Central,Referral
+302,56,Female,West,Email
+303,18,Female,North,Paid Search
+304,60,Female,North,Referral
+305,43,Other,Central,Organic
+306,24,Female,South,Paid Search
+307,32,Female,West,Email
+308,44,Male,North,Paid Search
+309,32,Female,South,Email
+310,23,Male,South,Referral
+311,49,Female,South,Organic
+312,49,Female,West,Organic
+313,23,Other,Central,Referral
+314,31,Other,Central,Social
+315,29,Male,West,Social
+316,48,Female,South,Social
+317,52,Female,Central,Social
+318,52,Male,East,Email
+319,62,Male,East,Social
+320,54,Male,West,Organic
+321,33,Female,West,Email
+322,23,Female,Central,Email
+323,46,Other,East,Organic
+324,61,Male,West,Paid Search
+325,63,Other,West,Email
+326,28,Male,South,Email
+327,29,Female,South,Organic
+328,19,Male,West,Organic
+329,24,Female,North,Social
+330,44,Female,South,Social
+331,43,Female,West,Referral
+332,35,Female,Central,Social
+333,32,Male,East,Referral
+334,57,Male,South,Paid Search
+335,39,Male,East,Social
+336,55,Male,West,Organic
+337,63,Female,East,Social
+338,32,Female,North,Organic
+339,27,Female,East,Social
+340,62,Female,East,Paid Search
+341,47,Female,West,Organic
+342,31,Female,Central,Organic
+343,47,Male,Central,Social
+344,42,Male,West,Referral
+345,60,Female,South,Organic
+346,30,Female,East,Social
+347,64,Male,North,Paid Search
+348,61,Female,Central,Referral
+349,26,Female,Central,Social
+350,25,Male,Central,Referral
+351,43,Male,South,Paid Search
+352,20,Female,South,Organic
+353,32,Female,Central,Social
+354,38,Male,East,Email
+355,63,Female,West,Referral
+356,64,Male,East,Referral
+357,25,Female,East,Referral
+358,59,Male,West,Email
+359,22,Female,Central,Paid Search
+360,53,Male,South,Social
+361,57,Male,Central,Organic
+362,59,Female,South,Social
+363,28,Male,East,Paid Search
+364,59,Male,Central,Organic
+365,23,Male,Central,Paid Search
+366,42,Female,Central,Social
+367,40,Female,South,Paid Search
+368,32,Other,Central,Referral
+369,19,Male,Central,Social
+370,54,Male,Central,Referral
+371,33,Male,North,Email
+372,49,Female,West,Organic
+373,37,Other,Central,Paid Search
+374,35,Female,West,Email
+375,59,Female,South,Social
+376,22,Male,West,Paid Search
+377,52,Female,North,Social
+378,53,Female,East,Referral
+379,35,Male,West,Paid Search
+380,30,Male,East,Organic
+381,18,Male,West,Paid Search
+382,62,Male,South,Referral
+383,62,Male,West,Email
+384,29,Male,West,Referral
+385,19,Female,West,Referral
+386,23,Male,South,Organic
+387,21,Male,South,Paid Search
+388,57,Female,South,Organic
+389,59,Female,East,Organic
+390,25,Female,East,Referral
+391,53,Male,South,Referral
+392,26,Female,East,Organic
+393,35,Male,South,Email
+394,46,Male,South,Social
+395,51,Female,West,Organic
+396,59,Female,Central,Referral
+397,20,Female,South,Referral
+398,27,Female,Central,Social
+399,31,Female,East,Email
+400,32,Male,North,Paid Search
+401,64,Male,South,Email
+402,54,Male,North,Social
+403,33,Male,North,Referral
+404,63,Female,South,Organic
+405,41,Male,East,Organic
+406,41,Female,West,Referral
+407,38,Female,North,Paid Search
+408,24,Female,Central,Paid Search
+409,61,Male,South,Email
+410,18,Male,North,Organic
+411,26,Other,West,Social
+412,28,Female,West,Paid Search
+413,31,Female,West,Organic
+414,24,Female,North,Referral
+415,18,Female,North,Organic
+416,49,Male,South,Organic
+417,63,Female,East,Email
+418,23,Male,Central,Referral
+419,31,Female,South,Organic
+420,41,Female,North,Email
+421,61,Female,Central,Social
+422,50,Male,North,Referral
+423,54,Male,North,Organic
+424,45,Female,East,Referral
+425,37,Male,East,Email
+426,27,Male,West,Referral
+427,58,Male,Central,Paid Search
+428,55,Male,Central,Referral
+429,19,Male,South,Email
+430,51,Female,Central,Organic
+431,21,Male,West,Referral
+432,52,Male,North,Email
+433,56,Male,Central,Paid Search
+434,24,Male,North,Social
+435,38,Male,East,Paid Search
+436,23,Female,West,Social
+437,44,Male,South,Referral
+438,61,Male,South,Referral
+439,21,Male,East,Paid Search
+440,36,Male,Central,Referral
+441,63,Male,South,Social
+442,32,Male,West,Email
+443,24,Female,East,Email
+444,40,Male,North,Social
+445,41,Female,West,Social
+446,49,Female,Central,Social
+447,32,Male,East,Referral
+448,62,Male,North,Paid Search
+449,42,Female,North,Paid Search
+450,31,Female,East,Paid Search
+451,63,Male,East,Organic
+452,61,Male,East,Paid Search
+453,41,Male,South,Organic
+454,19,Male,East,Organic
+455,46,Female,South,Email
+456,44,Male,West,Organic
+457,24,Male,West,Social
+458,47,Female,West,Email
+459,57,Male,North,Email
+460,22,Male,Central,Social
+461,51,Female,North,Organic
+462,24,Male,Central,Referral
+463,53,Male,North,Referral
+464,37,Male,East,Email
+465,18,Female,North,Organic
+466,63,Male,North,Organic
+467,25,Male,West,Paid Search
+468,46,Male,West,Organic
+469,26,Male,North,Referral
+470,61,Female,Central,Paid Search
+471,52,Male,South,Paid Search
+472,55,Female,South,Referral
+473,38,Female,South,Referral
+474,39,Female,East,Paid Search
+475,47,Male,North,Paid Search
+476,54,Female,East,Social
+477,57,Female,South,Email
+478,18,Male,North,Referral
+479,49,Female,South,Referral
+480,23,Female,West,Referral
+481,31,Male,West,Organic
+482,56,Female,South,Paid Search
+483,29,Male,South,Social
+484,55,Female,West,Organic
+485,39,Other,West,Paid Search
+486,28,Male,Central,Organic
+487,33,Female,Central,Referral
+488,42,Male,Central,Organic
+489,53,Female,Central,Organic
+490,46,Female,East,Organic
+491,61,Male,South,Organic
+492,58,Male,South,Social
+493,53,Male,South,Paid Search
+494,46,Male,West,Referral
+495,31,Male,West,Paid Search
+496,37,Male,Central,Social
+497,23,Male,North,Email
+498,35,Male,East,Email
+499,61,Female,South,Email
+500,38,Female,Central,Paid Search
+501,23,Female,South,Social
+502,48,Male,North,Referral
+503,63,Female,East,Referral
+504,58,Female,Central,Email
+505,30,Male,Central,Email
+506,39,Male,North,Referral
+507,42,Female,South,Email
+508,29,Male,North,Referral
+509,30,Female,South,Organic
+510,29,Other,East,Paid Search
+511,64,Male,South,Organic
+512,53,Male,North,Organic
+513,57,Other,East,Social
+514,56,Female,North,Paid Search
+515,63,Male,South,Social
+516,22,Female,North,Social
+517,59,Female,North,Email
+518,21,Female,East,Referral
+519,40,Female,Central,Referral
+520,45,Male,West,Paid Search
+521,34,Male,North,Paid Search
+522,24,Female,North,Email
+523,27,Male,South,Organic
+524,56,Female,West,Social
+525,32,Female,West,Social
+526,32,Male,Central,Organic
+527,61,Female,South,Email
+528,24,Male,North,Paid Search
+529,61,Female,North,Organic
+530,61,Male,North,Email
+531,46,Female,North,Organic
+532,25,Female,Central,Email
+533,25,Male,South,Organic
+534,31,Female,Central,Social
+535,45,Female,East,Referral
+536,25,Female,East,Paid Search
+537,39,Female,East,Email
+538,23,Other,Central,Email
+539,43,Male,North,Referral
+540,18,Female,North,Organic
+541,51,Male,East,Email
+542,20,Female,South,Referral
+543,27,Female,East,Email
+544,26,Male,West,Organic
+545,57,Male,East,Referral
+546,20,Female,South,Organic
+547,38,Male,South,Social
+548,45,Female,West,Social
+549,42,Male,South,Social
+550,49,Other,East,Social
+551,55,Male,East,Organic
+552,36,Male,West,Social
+553,56,Female,West,Referral
+554,32,Female,East,Social
+555,64,Male,South,Paid Search
+556,41,Male,South,Referral
+557,52,Female,East,Organic
+558,59,Female,South,Social
+559,55,Male,West,Social
+560,58,Female,South,Social
+561,43,Female,West,Referral
+562,20,Female,West,Social
+563,41,Female,Central,Referral
+564,26,Female,North,Organic
+565,59,Male,West,Email
+566,29,Female,North,Social
+567,28,Female,South,Paid Search
+568,29,Female,North,Paid Search
+569,48,Male,North,Email
+570,44,Male,North,Email
+571,62,Female,North,Email
+572,37,Male,Central,Organic
+573,31,Other,North,Social
+574,20,Male,South,Referral
+575,18,Female,West,Organic
+576,35,Female,Central,Social
+577,61,Male,Central,Social
+578,42,Male,North,Referral
+579,59,Female,Central,Paid Search
+580,22,Female,West,Social
+581,22,Male,North,Email
+582,57,Female,East,Organic
+583,23,Female,Central,Referral
+584,20,Male,South,Referral
+585,36,Male,North,Email
+586,61,Male,Central,Email
+587,50,Male,Central,Email
+588,22,Male,Central,Email
+589,57,Male,Central,Referral
+590,57,Female,Central,Social
+591,55,Male,East,Social
+592,60,Female,North,Email
+593,29,Male,West,Organic
+594,64,Male,South,Referral
+595,33,Female,East,Email
+596,55,Female,West,Email
+597,45,Male,Central,Paid Search
+598,54,Male,South,Paid Search
+599,47,Male,South,Social
+600,48,Female,West,Email
